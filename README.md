@@ -27,7 +27,7 @@ pip install numpy scipy matplotlib
 Clone the repository and execute the script:
 
 ```
-git clone https://github.com/<your-username>/digital-filters-implementation.git
+git clone https://github.com/amandalimon/digital-filters-implementation.git
 cd digital-filters-implementation
 python filtros_digitales.py
 ```
